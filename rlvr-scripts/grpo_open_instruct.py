@@ -208,7 +208,7 @@ if __name__ == "__main__":
         # Learning Rate & Scheduler
         lr_scheduler_type=args.lr_scheduler_type,
         learning_rate=args.learning_rate,
-        lr_scheduler_kwargs={"min_lr_rate": args.min_learning_rate},
+        lr_scheduler_kwargs={"min_lr": args.min_learning_rate},
         warmup_ratio=args.warmup_ratio,
 
         # Optimizer
